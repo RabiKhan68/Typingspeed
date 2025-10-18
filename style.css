@@ -1,0 +1,157 @@
+/* ===== Reset & Fonts ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Container ===== */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  width: 90%;
+  max-width: 700px;
+  padding: 30px 40px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* ===== Header ===== */
+h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: #00e0ff;
+  text-shadow: 0 0 10px #00e0ff;
+}
+
+/* ===== Settings ===== */
+.settings {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 500;
+}
+
+select, button {
+  background: #00e0ff;
+  border: none;
+  color: #111;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+select:hover, button:hover {
+  background: #00b8cc;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== Text Display ===== */
+.text-display {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 100px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-size: 1.1rem;
+  text-align: left;
+  color: #f1f1f1;
+  overflow-y: auto;
+}
+
+/* Highlight typing states */
+.text-display span.correct {
+  color: #00ff99;
+}
+
+.text-display span.incorrect {
+  color: #ff4d4d;
+}
+
+.text-display span.current {
+  text-decoration: underline;
+  color: #ffd700;
+}
+
+/* ===== Text Input ===== */
+#text-input {
+  width: 100%;
+  height: 120px;
+  border: 2px solid #00e0ff;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  outline: none;
+  resize: none;
+  transition: border 0.3s;
+}
+
+#text-input:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+/* ===== Stats Section ===== */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.stats p {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  flex: 1 1 30%;
+  margin: 5px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.stats p:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .settings {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  #text-input {
+    height: 100px;
+  }
+}
